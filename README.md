@@ -18,6 +18,13 @@ Program ini juga dikembangkan melalui Mini-Challenge dengan menambahkan atribut 
 - Mengimplementasikan method `isAlive()`.
 - Menampilkan informasi karakter melalui `toString()`.
 
+  ## Fitur Program
+- Enum CharacterType dengan empat tipe karakter.
+- Encapsulation menggunakan atribut private.
+- Dua constructor pada Character.
+- Validasi nilai mana.
+- Method getMana(), setMana(), isAlive(), dan toString().
+
 ## Screenshot Output Program
 
 Screenshot hasil eksekusi program dapat dilihat di bawah ini.
@@ -44,16 +51,14 @@ TP3-1/
 
 ## Identitas Mahasiswa
 
-- **Nama:** [Nama Lengkap]
-- **NIM:** [NIM]
-- **Kelas:** [Kelas]
-- **Mata Kuliah:** Java Visual (SIH-6406)
+- Nama: Mutiara Fitri Salbilla Harahap
+- NIM: 253303621258
+- Mata Kuliah: Java Visual
+- Tugas: TP3/AP3
 - **Tugas:** TP3 AP3 — Character Manager Sprint #1
 
 ## Dokumentasi Analisis Desain
 
-Google Docs: [Masukkan link Google Docs Bagian D di sini]
-
----
+Google Docs:https://docs.google.com/document/d/1c2jjhubWPmREqBDIt35Q-aLqNw1opi7B00iD8IBh7-0/edit?usp=sharing
 
 Character Manager Sprint #1 — Java Visual SIH-6406 — Universitas Prima Indonesia.
