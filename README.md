@@ -105,7 +105,7 @@ Screenshot pengujian program akan ditampilkan pada bagian ini.
 
 Dokumen analisis Object Reference untuk tugas Sprint 2:
 
-**Google Docs:** [https://docs.google.com/document/d/1ZhUZEKh7_Dy7kive_PdXMwpcFoj7UvGTjgpmzhKEovE/edit?usp=sharing]
+**Google Docs:** [https://docs.google.com/document/d/1q9WTwL5RiHq1wC2y9FD_c4ehX7G7aZztEsrGbPcMq-E/edit?usp=sharing]
 
 Dokumen tersebut membahas:
 1. Hubungan referensi objek antara variabel `a` dan `b`.
