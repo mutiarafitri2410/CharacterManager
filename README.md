@@ -50,7 +50,6 @@ Pengujian mencakup penambahan karakter, penolakan nama duplikat, pencarian, peng
 Dokumen analisis Object Reference:
 
 https://docs.google.com/document/d/1ZhUZEKh7_Dy7kive_PdXMwpcFoj7UvGTjgpmzhKEovE/edit?usp=sharing
-
 ---
 
 # TP8 – Character Manager Sprint #3
@@ -134,7 +133,7 @@ Dokumen analisis TP8 membahas lima materi utama:
 
 **Link Google Docs TP8:**
 
-[https://docs.google.com/document/d/1ZhUZEKh7_Dy7kive_PdXMwpcFoj7UvGTjgpmzhKEovE/edit?usp=sharing]
+https://docs.google.com/document/d/1ZhUZEKh7_Dy7kive_PdXMwpcFoj7UvGTjgpmzhKEovE/edit?usp=sharing
 
 ### F. Kesimpulan TP8
 
